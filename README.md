@@ -2,7 +2,7 @@
 
 An interactive dashboard that analyses sales and profit for an Indian e-commerce store.
 
-**Live demo:** PASTE_YOUR_STREAMLIT_LINK_HERE
+**Live demo:** https://ecommerce-sales-dashboard1727.streamlit.app/
 
 ## Features
 - KPIs: total sales, profit, profit margin and orders
